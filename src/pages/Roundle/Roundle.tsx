@@ -38,7 +38,7 @@ const Roundle: React.FC = () => {
 
   const GUESS_COUNT_MAX: Record<GameMode, number> = {
     Original: 6,
-    Alternate: 8,
+    Alternate: 6,
   };
 
   const guessCount = guesses[mode].length;

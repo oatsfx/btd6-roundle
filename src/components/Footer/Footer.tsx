@@ -10,6 +10,13 @@ const Footer: React.FC = () => {
         Ltd. and their products are used for entertainment purposes only.
       </p>
       <p className="text-xs opacity-40">
+        Answers are generated daily with the help of the World Time API by{" "}
+        <a href="https://time.now" target="_blank" className="underline">
+          time.now
+        </a>
+        .
+      </p>
+      <p className="text-xs opacity-40">
         By using this site, you subject yourself to having your guesses stored
         locally.
       </p>

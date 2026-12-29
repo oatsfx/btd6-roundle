@@ -57,7 +57,7 @@ const useDailyNumber = (): DailyNumberResult => {
 
     const fetchTime = async () => {
       try {
-        const res = await fetch("https://time.now/api/server-time", {
+        const res = await fetch("https://time.now/developer/api/time", {
           cache: "no-store",
           headers: {
             "Content-Type": "application/json",
@@ -65,7 +65,7 @@ const useDailyNumber = (): DailyNumberResult => {
         });
         const data = await res.json(); // returns "dateTime": "2025-08-13T22:35:00"
         //console.log(data);
-        const now = new Date(data.utc_iso);
+        const now = new Date(data.utc_datetime);
 
         // const scalar = 20;
         // const counts: Record<number, number> = {};
